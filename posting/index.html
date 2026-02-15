@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Posting App</title>
+
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="left">
+            <i class="bi bi-envelope"></i>:<span id="userEmail"></span>
+        </div>
+
+        <div class="right">
+            <button onclick="logout()" id="logoutBtn">Logout</button>
+        </div>
+
+    </nav>
+
+
+
+    <div class="container">
+
+        <form>
+            <h2>📢 Create Post</h2>
+
+            <input type="text" id="title" placeholder="Enter Title">
+
+            <textarea id="desc" rows="10" placeholder="Enter Description"></textarea>
+
+            <button " type="submit">Post Now</button>
+
+        </form>
+        <div class="posts" id="posts"></div>
+
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
+
+
+    <script src="script.mjs"></script>
+
+</body>
+
+</html>

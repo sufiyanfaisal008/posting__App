@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.navbar {
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+}
+
+.left {
+    font-size: 16px;
+}
+
+.right button {
+    background: red;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 900;
+}
+
+.right button:hover {
+    background: darkred;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+}
+
+form {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #667eea;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5563d8;
+}
+
+.posts {
+    margin-top: 25px;
+    background: #fff;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.post {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.single-post{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1px;
+    padding: 20px;
+}
+
+.single-post h3 {
+    margin-top: 10px;
+    color: #707070;
+    font-size: 13px;
+}
+
+.single-post p {
+    margin: 0;
+    color: #555;
+}
+
+.post-btns{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+   flex-direction: column;
+   margin: 20px 0px;
+}
+
+.post-btns button{
+   background-color: white;
+   color: black;
+   border: 1px solid gray;
+   border-radius: 20px;
+}
+
+@media(max-width:480px) {
+    .container {
+        padding: 20px;
+    }
+
+    input,
+    textarea {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+}
